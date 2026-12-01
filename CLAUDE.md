@@ -33,6 +33,12 @@ with scratches/imperfections, not flat clean panels. No USMA crest/colors.
 
 ## Content ground rules (confirmed with the user)
 
+- **2026-12-01 compliance pass**: page is framed as an independent student
+  project. No USMA/West Point institution block, no LTC advisor names, no
+  "Unclassified" tag, no attachments list, no detection/personnel framing.
+  Disclaimer at the bottom of References. Refs trimmed to the 4 cited.
+  Don't re-add any of these without the advisor's OK.
+
 - **Defense framing**: name defense applications generally (signature
   reduction across the optical and radio spectrum), **no specific
   platforms** (HMMWV imagery / named hardware explicitly rejected).
