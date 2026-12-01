@@ -38,6 +38,9 @@ with scratches/imperfections, not flat clean panels. No USMA crest/colors.
   "Unclassified" tag, no attachments list, no detection/personnel framing.
   Disclaimer at the bottom of References. Refs trimmed to the 4 cited.
   Don't re-add any of these without the advisor's OK.
+- **2026-12-01 demo pass**: page is now a plain-language demo. No names
+  at all (contact/roster section removed), no research-status or radio
+  testing copy. Disclaimer is generic (no institution named).
 
 - **Defense framing**: name defense applications generally (signature
   reduction across the optical and radio spectrum), **no specific
