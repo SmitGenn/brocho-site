@@ -911,3 +911,12 @@
     color: #e8eaed;
     border-color: #e8eaed;
   }
+
+  .disclaimer{
+    margin-top: 2.5rem;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    line-height: 1.6;
+    color: var(--text-dim);
+    max-width: 60ch;
+  }
